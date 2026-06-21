@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:id="@+id/linesFragmentLayout"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:orientation="vertical"
+android:padding="16dp">
+
+<TextView
+    android:id="@+id/linesTitleTextView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Sofia Transport Lines"
+    android:textSize="22sp"
+    android:textStyle="bold" />
+
+<Button
+    android:id="@+id/bus94Button"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Bus 94 - Studentski grad" />
+
+<Button
+    android:id="@+id/bus280Button"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Bus 280 - Sofia University" />
+
+<Button
+    android:id="@+id/tram10Button"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Tram 10 - City Center" />
+
+</LinearLayout>
